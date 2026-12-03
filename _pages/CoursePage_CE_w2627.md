@@ -64,7 +64,8 @@ nav: false
 | **Lecture 2** | Oct 29, 2026 | **More on symmetric primitives - 1** | [Slides](/assets/course_CE_WiSe2627/L2.pdf) |
 | **Lecture 3** | Nov 5, 2026 | **More on symmetric primitives - 2** | [Slides](/assets/course_CE_WiSe2627/L3.pdf) |
 | **Lecture 4** | Nov 19, 2026 | **Diffie-Hellam key handshake and groups** | [Slides](/assets/course_CE_WiSe2627/L4.pdf) |
-| **Lecture 4** | Nov 26, 2026 | **Digital signatures and certificates** | [Slides](/assets/course_CE_WiSe2627/L5.pdf) |
+| **Lecture 5** | Nov 26, 2026 | **Digital signatures and certificates** | [Slides](/assets/course_CE_WiSe2627/L5.pdf) |
+| **Lecture 6** | Dec 3, 2026 | **TLS handshake, symmetric ratchet** | [Slides](/assets/course_CE_WiSe2627/L6.pdf) |
 
 <br>
 
